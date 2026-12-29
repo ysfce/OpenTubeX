@@ -1220,10 +1220,8 @@ Settings:
       Prepare in Background: Начинать подготовку закадрового перевода в фоновом режиме
       Background Preparation Tooltip: Отправляет службе перевода идентификатор текущего видео, его продолжительность и выбранный язык сразу после загрузки поддерживаемого видео.
       Language: Язык закадрового перевода
-      Supported Source Languages: 'Поддерживаемые исходные языки: русский, английский, китайский, корейский, арабский, французский, итальянский, испанский, немецкий и японский.'
       Voice Volume: Громкость перевода
       Original Volume: Громкость оригинальной звуковой дорожки
-      Russian: Русский
       English: Английский
       Kazakh: Казахский
     Hold to Speed Up:
@@ -1263,7 +1261,6 @@ Settings:
       Timestamp Notes: Заметки с отметками времени
       Volume: Громкость
       Seeking: Перемотка
-      Video and Audio: "Видео и звук"
     Enable FCast: "Включить FCast"
     Screenshot:
       Legacy Formats: "Устаревшие форматы"
@@ -1276,7 +1273,6 @@ Settings:
     Double-Tap the Sides to Skip: "Двойное касание по краям видео для перемотки"
     Double-Tap With Two Fingers to Skip Chapters: "Двойное касание двумя пальцами для перехода по главам"
     Player Controls:
-      Audio: Аудио
       Video: Видео
       Seek Bar and Overlay: Полоса перемотки и наложение
       Volume Boost Description: Делает тихие видео громче
@@ -3440,13 +3436,11 @@ Downloads:
   Unsaved: Не сохранено
   Media Type: Тип медиафайла
   Video: Видео
-  Audio: Аудио
   Maximum Resolution: Максимальное разрешение
   Best Available: Лучшее доступное
   Automatic: Автоматически
   Container: Контейнер
   Video Codec: Видеокодек
-  Audio Codec: Аудиокодек
   File Name Template: Шаблон имени файла
   File Name Template Help: 'Доступные поля: {title}, {author}, {upload_date}, {id}, {playlist}, {playlist_index}, {ext}'
   Time Range and Chapters: Диапазон времени и главы
@@ -3471,88 +3465,6 @@ Downloads:
     Descriptive: '{language} (тифлокомментарий)'
   Embed Cover Art: Встроить миниатюру как обложку
   Embed Metadata: Встроить название, автора, описание и главы
-  Additional yt-dlp Arguments: Дополнительные аргументы yt-dlp
-  Template Name: Название шаблона
-  Save Template: Сохранить шаблон
-  Delete Template: Удалить шаблон
-  Template Saved: Шаблон загрузки «{name}» сохранён
-  Template Name Exists: Шаблон загрузки с названием «{name}» уже существует.
-  Choose Folder: Изменить
-  Select Folder: Выбрать папку
-  Folder Required: Выберите папку загрузки, чтобы включить загрузки.
-  System Downloads Folder: Системная папка «Загрузки»
-  App Folder: Папка приложения в «Файлах»
-  Processing: Обработка…
-  Activity:
-    Saving Chat: 'Сохранение повтора чата…'
-    Setting Up Tools: 'Настройка yt-dlp и FFmpeg…'
-    Fetching Info: 'Получение сведений о видео…'
-    Solving Challenge: 'Решение задачи YouTube…'
-    Retrying: 'Повторная попытка после ошибки (попытка {attempt})…'
-    Waiting: 'Ожидание {seconds} секунду… | Ожидание {seconds} секунды… | Ожидание {seconds} секунд…'
-    Downloading Video: 'Загрузка видео'
-    Downloading Audio: 'Загрузка аудио'
-    Merging: 'Объединение видео и аудио…'
-    Converting Audio: 'Преобразование аудио…'
-    Converting Video: 'Преобразование видео…'
-    Embedding Subtitles: 'Встраивание субтитров…'
-    Embedding Cover Art: 'Встраивание обложки…'
-    Adding Metadata: 'Добавление метаданных…'
-    Fetching Segments: 'Получение сегментов SponsorBlock…'
-    Removing Segments: 'Удаление сегментов…'
-    Splitting Chapters: 'Разделение на главы…'
-    Converting Subtitles: 'Преобразование субтитров…'
-    Converting Cover Art: 'Преобразование обложки…'
-    Joining Files: 'Объединение файлов…'
-    Moving Files: 'Перемещение файлов…'
-    Saving: 'Сохранение в папку загрузки…'
-    Fixing File: 'Исправление медиафайла…'
-    Time Left: 'осталось {time}'
-  Log:
-    Show: 'Показать журнал yt-dlp'
-    Title: 'Журнал yt-dlp'
-    Loading: 'Загрузка журнала…'
-    Empty: 'yt-dlp пока ничего не вывел.'
-    Unavailable: 'Этот журнал больше недоступен. OpenTubeX хранит журналы только до закрытия.'
-    Copied: 'Журнал скопирован'
-  Queued: В очереди
-  Queued Position: В очереди, позиция {position}
-  Paused: Приостановлена
-  Pausing: Текущее задание завершится, после чего очередь будет приостановлена
-  Download Complete: Загрузка завершена
-  Download Cancelled: Загрузка отменена
-  Download Failed: Ошибка загрузки
-  File Name Shortened: Имя файла было сокращено из-за слишком длинного названия видео.
-  Some Videos Not Downloaded: Не удалось скачать некоторые видео из этого плейлиста.
-  Playlist Video Position: Видео {index} из {count}
-  Videos Selected: 'Видео: выбрано {selected} из {total}'
-  Loading Remaining Videos: Загрузка оставшихся видео…
-  Unloaded Videos Excluded: Некоторые видео не удалось загрузить. Они скачиваются, только если выбраны все видео.
-  Too Many Videos Selected: Выберите не более {max} видео или все.
-  Videos in Progress: Видео в процессе
-  Insufficient Disk Space: Недостаточно места на диске. Требуется около {required}, доступно {available}.
-  Unknown Download Size: Размер загрузки неизвестен. В целевой файловой системе доступно {available}.
-  Disk Space Check Unavailable: Не удалось проверить доступное место на диске перед началом загрузки.
-  Download Failure Hint: Проверьте {issuesLink}, затем попробуйте переключить канал yt-dlp на Nightly или Master в разделе «Настройки» → «Дополнительно» → «Внешнее ПО».
-  yt-dlp YouTube Issues: последние проблемы yt-dlp с YouTube
-  Automatic Download Started: Автоматическая загрузка началась
-  Automatic Download Started Body: Фоновая загрузка «{title}» с канала {channel}.
-  Automatic Download Complete: Автоматическая загрузка завершена
-  Automatic Download Failed: Сбой автоматической загрузки
-  Automatic Download Could Not Start: Не удалось начать автоматическую загрузку «{title}».
-  Automatic Download Skipped: Пропущено фильтрами автоматической загрузки
-  Cancel Download: Отменить загрузку
-  yt-dlp Not Found: Не удалось найти yt-dlp. Установите его или укажите путь в разделе «Настройки» → «Дополнительно» → «Внешнее ПО».
-  Download Complete Template: Загрузка «{title}» завершена
-  Download Failed Template: Не удалось загрузить «{title}»
-  Templates:
-    Video Best: Видео - лучшее качество
-    Video Resolution: Видео - {resolution}
-    Audio Best: Аудио - лучшее качество
-    Audio Format: Аудио - {format}
-    Subtitles Format: Субтитры - {format}
-  Waiting for Unmetered Network: "Ожидание безлимитной сети"
-  Waiting for Charging: "Ожидание зарядного устройства"
   Remove File Failed: Не удалось удалить скачанный файл.
   Removed Listened Episode: Загрузка «{title}» удалена после прослушивания
   Removed Watched Video: Загрузка «{title}» удалена после просмотра
@@ -3593,95 +3505,15 @@ Search Bar:
   Playlists Saved: 'Сохранён {count} плейлист | Сохранено {count} плейлиста | Сохранено {count} плейлистов'
   Search Platform: Поиск в {platform} / Перейти по адресу
   Search All Platforms: Поиск на всех платформах / Перейти по адресу
-Theme Discovery:
-  Discover Themes: "Найти темы"
-  Refresh: "Обновить"
-  View on GitHub: "Посмотреть на GitHub"
-  Load Error: "Не удалось загрузить темы. Попробуйте обновить список."
-  Loading: "Загрузка…"
-  No Themes: "Темы для установки не найдены."
-  No Preview: "Снимок экрана недоступен"
-  Load More: "Загрузить ещё"
-  Applied: "Применено"
-  Apply Theme: "Применить тему"
-  Install and Apply: "Установить и применить"
-  Update and Apply: "Обновить и применить"
-
-Connection:
-  Offline: Не в сети
-  Reconnecting: "Соединение потеряно. Попытка переподключения…"
-  Back Online: "Снова в сети"
-
-App Icon:
-  Restart: "Перезапустить приложение"
-  Saved Message: "Значок сохранён. Обновление в лаунчере может занять немного времени."
-  Title: "Значок приложения"
-  Error: "Не удалось загрузить или изменить значок приложения"
-  App Menu Hint: "Также меняет значок в меню приложений и на панели задач."
-  Running Only Hint: "Применяется к открытым окнам. Док, панель или средство запуска могут по-прежнему показывать исходный значок."
-  Windows Hint: "Также меняет ярлыки OpenTubeX. Закреплённые значки на панели задач обновятся после выхода из системы или перезапуска Windows."
 
 App Lock:
-  Title: "Блокировка приложения"
-  Enable: "Требовать блокировку экрана"
   Enable Tooltip: "Запрашивает отпечаток пальца, лицо, PIN-код, графический ключ или пароль при возврате в OpenTubeX. Также скрывает превью в недавних приложениях."
-  Lock After: "Блокировать через"
-  Immediately: "Сразу"
-  1 Minute: "1 минуту"
-  5 Minutes: "5 минут"
-  15 Minutes: "15 минут"
-  1 Hour: "1 час"
-  Unavailable: "Чтобы использовать блокировку приложения, настройте блокировку экрана в настройках Android."
-  Error: "Не удалось изменить блокировку приложения"
-  Locked: "OpenTubeX заблокирован"
-  Unlock: "Разблокировать"
-  Prompt Title: "Разблокировать OpenTubeX"
 
-Tray:
-  Hide All Windows: "Скрыть все окна"
-  Show All Windows: "Показать все окна"
 Close Confirmation:
   Background Sync Warning: Выход из приложения остановит фоновое обновление подписок.
   Hide Window: Скрыть окно
   Running Downloads Message: 'Незавершённых загрузок: {count}. Вы уверены, что хотите выйти из OpenTubeX? | Незавершённых загрузок: {count}. Вы уверены, что хотите выйти из OpenTubeX? | Незавершённых загрузок: {count}. Вы уверены, что хотите выйти из OpenTubeX?'
   Downloads Continue Later: 'Загрузки продолжатся с того места, где остановились, когда OpenTubeX откроется снова. Записи прямых трансляций останавливаются и сохраняют уже записанное.'
-
-Tray Icon:
-  Title: "Значок в трее"
-  Follow App Theme: "Использовать тему приложения"
-  Monochrome: "Монохромный"
-
-Form Inputs:
-  Browse: "Обзор"
-  Use Default Path: "Использовать по умолчанию"
-  Enter Password Hint: "Введите свой пароль"
-  Enter Username Hint: "Введите своё имя пользователя"
-  Vault Name Hint: "Введите название своего хранилища"
-  Choose Password Hint: "Выберите пароль"
-  Confirm Password Hint: "Повторите новый пароль"
-  Encryption Passphrase Hint: "Введите свою парольную фразу шифрования"
-  Show Password: "Показать пароль"
-  Hide Password: "Скрыть пароль"
-  Search Text Hint: "Введите поисковые слова"
-  Playlist Description Hint: "Опишите этот плейлист"
-  Filename Preview: "Предпросмотр имени файла"
-  Enter Channels: "Введите каналы"
-  Enter Text: "Введите текст"
-  Video URL: URL видео или плейлиста
-  Paste Link: Вставьте ссылку на видео или плейлист
-  Example: напр. {example}
-  No Minimum: Без минимума
-  No Maximum: Без максимума
-  Any Age: Любой возраст
-  Included Terms Example: напр. инструкция, обзор
-  Excluded Terms Example: напр. трейлер, анонс
-  Global Arguments Hint: Необязательные аргументы для каждой загрузки
-  Unlimited Hint: 0 — без ограничений
-  Add Argument: Добавить аргумент
-  Template Name Example: напр. Только аудио
-  Download Arguments Hint: Необязательные аргументы для этой загрузки
-  Generated ID Hint: Оставьте пустым, чтобы сгенерировать ID
-  Default Value: "По умолчанию: {value}"
 
 Search Filters:
   Possible Age Restriction Hint: "Возможно, YouTube установил возрастное ограничение для этого поискового запроса."
@@ -3697,50 +3529,6 @@ Search Filters:
   Prioritize:
     Newest: Сначала новые
 
-Storage Startup Error:
-  Title: "Не удалось загрузить данные приложения"
-  Message: "Освободите место на устройстве и попробуйте снова. Синхронизация приостановлена до загрузки ваших данных."
-  Web Message: "Если OpenTubeX открыт в другой вкладке, закройте её и повторите попытку."
-  Insecure Web Message: "OpenTubeX может сохранять ваши данные, только если он открыт по HTTPS или на localhost. Откройте этот адрес через https://."
-  Unavailable Web Message: "Браузер не может открыть своё хранилище для этого сайта. Его мог повредить сбой или отключение электричества, либо браузер блокирует здесь данные сайтов. Очистка данных этого сайта в браузере исправляет повреждённое хранилище, но удаляет библиотеку, сохранённую в этом браузере. Если у вас есть резервная копия или вы пользуетесь синхронизацией, затем восстановите библиотеку из неё."
-  Details: "Подробности"
-  Retry: "Повторить"
-  In Use Title: "OpenTubeX открыт в другой вкладке"
-  In Use Message: "OpenTubeX можно использовать только в одной вкладке одновременно. Если использовать его здесь, он закроется в другой вкладке."
-  Use Here: "Использовать здесь"
-Native Permissions:
-  Local Network Denied: "В разрешении на доступ к устройствам поблизости отказано."
-  Local Network: "Находить устройства в локальной сети и транслировать на них видео, а также синхронизировать настройки и данные между устройствами."
-
-# Entries of the Android share menu and the iOS share extension; they follow the system language.
-Share Menu:
-  Save to Favorites: Сохранить в Избранное
-  Save to Watch Later: Сохранить в «Смотреть позже»
-  Save to Playlist: Сохранить в плейлист
-  Save to Named Playlist: Сохранить в {playlistName}
-  Add to Queue: Добавить в очередь
-  Download: Скачать
-  Open: Открыть в OpenTubeX
-  Cancel: Отмена
-  No Link: В отправленных данных нет ссылки.
-  Queued: OpenTubeX завершит это при следующем запуске.
-
-# Short, single-line bottom-navigation labels; keep them readable in 64px slots.
-Mobile Navigation:
-  home: "Главная"
-  subscriptions: "Подписки"
-  userplaylists: "Плейлисты"
-  history: "История"
-  subscribedchannels: "Каналы"
-  trending: "Тренды"
-  popular: "Популярное"
-  stats: "Статистика"
-  more: "Ещё"
-  twitch: "Twitch"
-  notes: 'Заметки'
-
-Installer:
-  Create Desktop Shortcut: Создать ярлык на рабочем столе
 Older Version Changes:
   Title: "Изменения из более старой версии"
   Message: "Изменения, внесённые в более старой версии OpenTubeX, применены к вашей библиотеке."
@@ -3749,29 +3537,6 @@ Library Format Changed:
   Title: "Библиотека переведена в новый формат"
   Message: "Ваша библиотека теперь использует новый формат хранения."
   Older Versions: "Более старые версии OpenTubeX могут открыть вашу библиотеку в том виде, в каком она была до этого обновления, пока вы снова не запустите эту версию. После этого их копия удаляется, чтобы освободить место."
-Invidious Fallback Warning: "Этот запрос обходит настроенный вами экземпляр Invidious и подключается напрямую к YouTube, раскрывая ваш IP-адрес."
-Automatically unloaded to free memory: "Автоматически выгружена для освобождения памяти"
-Home Widgets:
-  Continue Watching: "Продолжить просмотр"
-  Continue Watching Description: "Продолжайте видео, которые вы начали смотреть"
-  Continue Watching Empty: "Здесь появятся видео, которые вы начнёте смотреть"
-  Quick Access: "Быстрый доступ"
-  Quick Access Description: "Открыть до 4 выбранных вами страниц"
-  Choose Pages: "Выберите до 4 страниц"
-  Pages: "Страницы"
-  Search: "Поиск"
-  Subscriptions: "Подписки"
-  Watch Later: "Смотреть позже"
-  History: "История"
-  Playlists: "Плейлисты"
-  Downloads: "Загрузки"
-  Watch Time: "Время просмотра"
-  Watch Time Description: "Ваше время просмотра за последние 7 дней"
-  Today: "Сегодня"
-  Last 7 Days: "Последние 7 дней"
-  Recent Downloads: "Недавние загрузки"
-  Recent Downloads Description: "Воспроизводите скачанные вами видео"
-  Recent Downloads Empty: "Здесь появятся видео, которые вы скачаете"
 Subscription Groups:
   Groups: Группы
   All: Все
@@ -3808,7 +3573,6 @@ Yattee Server:
     Streams unavailable: Не удалось загрузить потоки этого видео с сервера Yattee. Проверьте сервер кнопкой «Проверить подключение» в разделе «Настройки» → «Дополнительно».
     Unreachable: Не удалось подключиться к серверу Yattee ({instance}). Проверьте URL и работает ли сервер в Настройки → Дополнительно.
     Invalid response: Сервер Yattee ({instance}) вернул веб-страницу или другой нечитаемый ответ вместо запрошенных данных. Проверьте URL в Настройки → Дополнительно и не блокирует ли запрос прокси перед сервером.
-Yattee Fallback Warning: Этот запрос обходит настроенный вами сервер Yattee и подключается напрямую к YouTube, раскрывая ваш IP-адрес.
 Update With Package Manager: 'Обновить с помощью {packageManager}:'
 Update Command Copied: 'Команда обновления скопирована'
 App Update:
@@ -3829,25 +3593,6 @@ Download for Arm64: 'Скачать для Arm64'
 Outdated WebView: 'Android System WebView {version} слишком старый для OpenTubeX, поэтому части приложения могут выглядеть сломанными или не работать. Обновите Android System WebView до версии {minimum} или новее либо выберите более новую реализацию WebView в разделе «Для разработчиков».'
 Update WebView: Обновить
 Donation Notice: 'Нравится OpenTubeX? Это бесплатное приложение без рекламы. Пожертвование помогает финансировать его разработку. Это разовое сообщение, и после закрытия оно больше не появится.'
-Digital Wellbeing:
-  Watch time limit almost reached: "Осталось {duration} до дневного лимита времени просмотра"
-  Shorts limit almost reached: "Осталось {duration} до дневного лимита Shorts"
-  Daily watch time limit reached: "Дневной лимит времени просмотра достигнут"
-  Daily Shorts limit reached: "Дневной лимит Shorts достигнут"
-  Watched today: "Сегодня вы посмотрели {duration}."
-  Shorts watched today: "Сегодня вы посмотрели {duration} Shorts."
-  15 More Minutes: "Ещё 15 минут"
-  Ignore for Today: "Игнорировать сегодня"
-  Not enough watch time left: "На сегодня не осталось достаточно времени просмотра"
-  Not enough Shorts time left: "На сегодня не осталось достаточно времени для Shorts"
-  Video needs more time: "Для этого видео нужно {needed}, но от сегодняшнего лимита осталось только {left}."
-  Allow This Video: "Разрешить это видео"
-  Time to take a break: "Пора сделать перерыв"
-  Watching for: "Вы смотрите уже {duration}."
-  Time for bed: "Пора спать"
-  Bedtime started at: "Ваше время сна началось в {time}."
-  Remind Me in 10 Minutes: "Напомнить через 10 минут"
-  Skip Tonight: "Пропустить сегодня"
 Notification Center:
   Notifications: "Уведомления"
   Notifications With Unread: "Уведомления (непрочитанных: {count})"
@@ -3857,80 +3602,6 @@ Notification Center:
   Clear: "Очистить"
   Empty: "Уведомлений пока нет"
   Empty Hint: "Здесь будут появляться напоминания о трансляциях и новые видео с каналов, для которых включены уведомления."
-Platforms:
-  Tracks: Треки
-  Playlists: Плейлисты
-  Follower Count: '{count} подписчик | {count} подписчика | {count} подписчиков'
-  Open Website: Открыть в {platform}
-  Open Channel: Открыть канал в {platform}
-  Channel Not Found: Этот канал не найден.
-  Playlist Not Found: Этот плейлист не найден.
-  Load Error: Не удалось загрузить эту страницу с {platform}.
-  Empty Tab: Здесь пока ничего нет.
-  Browser Check: "{platform} просит подтвердить, что вы человек, прежде чем показать эту страницу."
-  Verify: "Подтвердить"
-  Categories: "Категории"
-  Category Not Found: "Не удалось найти эту категорию."
-  Category Tags: "Теги категории"
-  Stream Tags: "Теги трансляции"
-  Language: "Язык"
-  All Languages: "Все языки"
-  Other Language: "Другой"
-  American Sign Language: "американский жестовый язык"
-  Search Tags: "Поиск тегов"
-  Add Tag: "Добавить тег"
-  Remove Tag: "Удалить {tag}"
-  Sort:
-    Viewers: "Зрители (по убыванию)"
-    Viewers Ascending: "Зрители (по возрастанию)"
-    Started: "Недавно начавшиеся"
-    Relevance: "Рекомендуемые"
-    Published: "Недавно опубликованные"
-    Views: "Просмотры (по убыванию)"
-    Top Day: "Топ за 24 часа"
-    Top Week: "Топ за 7 дней"
-    Top Month: "Топ за 30 дней"
-    Top All: "Топ за всё время"
-  Video Type:
-    Video Type: "Тип видео"
-    All: "Все видео"
-    Archive: "Прошедшие трансляции"
-    Highlight: "Лучшие моменты"
-    Upload: "Загрузки"
-  Anonymous: "Аноним"
-  Category Name Unavailable: Название категории недоступно
-YouTube Account:
-  "{author} replied to {commentAuthor}": "{author} ответил(а) пользователю {commentAuthor}"
-  Like: "Нравится"
-  Dislike: "Не нравится"
-  Rating Failed: "Не удалось поставить оценку на YouTube: {error}"
-  Vote Failed: "Не удалось проголосовать на YouTube: {error}"
-  Subscribe Failed: "Не удалось подписаться на YouTube: {error}"
-  Unsubscribe Failed: "Не удалось отписаться на YouTube: {error}"
-  Subscriptions Synced: "Подписки синхронизированы с YouTube: добавлено {added}, удалено {removed}"
-  Playlist Update Failed: "Не удалось обновить плейлист {playlistName} на YouTube: {error}"
-  Add a comment: "Добавить комментарий"
-  Add a reply: "Добавить ответ"
-  Mention Suggestions: "Варианты упоминаний"
-  Switch Channel: "Сменить канал"
-  Comment: "Комментировать"
-  Reply: "Ответить"
-  Comment Posted: "Комментарий опубликован"
-  Reply Posted: "Ответ опубликован"
-  Comment Failed: "Не удалось опубликовать комментарий: {error}"
-  Delete Comment: "Удалить комментарий"
-  Delete Comment Confirmation: "Удалить ваш комментарий с YouTube?"
-  Comment Deleted: "Комментарий удалён"
-  Delete Comment Failed: "Не удалось удалить комментарий: {error}"
-  Edit Comment: "Изменить комментарий"
-  Save: "Сохранить"
-  Comment Edited: "Комментарий изменён"
-  Edit Comment Failed: "Не удалось изменить комментарий: {error}"
-  Recommendations: "Рекомендации YouTube"
-  Recommendations Failed: "Не удалось загрузить ваши рекомендации YouTube."
-  "{author} replied to your comment": "{author} ответил(а) на ваш комментарий"
-  "{author} hearted your comment": "{author} отметил(а) ваш комментарий сердечком"
-  Your comment got {count} likes: "Ваш комментарий набрал {count} отметку «Нравится» | Ваш комментарий набрал {count} отметки «Нравится» | Ваш комментарий набрал {count} отметок «Нравится»"
 App Menu:
   About App: О программе {appName}
   Services: Службы
@@ -3947,27 +3618,8 @@ App Menu:
   Next Tab: Следующая вкладка
   Previous Tab: Предыдущая вкладка
   Help: Справка
-Twitch Page:
-  Twitch: "Twitch"
-  Search: "Поиск в Twitch"
-  Search Placeholder: "Категории и каналы"
-  Following: "Отслеживаемые"
-  Offline: "Не в сети"
-  No Followed Channels: "Вы пока не отслеживаете ни одного канала на Twitch."
-  No Followed Channels Live: "Ни один из отслеживаемых каналов сейчас не ведёт трансляцию."
 New Incognito Tab: Новая вкладка инкогнито
 Incognito Tab: Вкладка инкогнито
-Text Translation:
-  Translating, please wait: Перевод…
-  Translation failed: Не удалось перевести
-  Downloading Language Model: "Загрузка языковой модели {source} → {target} ({size}) с {host}"
-  Downloading Language Models: "Загрузка языковых моделей {language} ({size}) с {host}"
-  Language Not Available On Device: "Текст на языке {language} нельзя перевести на этом устройстве"
-  Unknown Language: "Язык этого текста неизвестен"
-  Already In Language: "Это сообщение уже на языке {language}"
-  Confirm Download: "Для перевода {source} → {target} на этом устройстве нужны языковые модели ({size}) с {host}."
-  Confirm Engine Download: "Для перевода на этом устройстве нужны движок перевода Mozilla, который является программой, и языковые модели ({size}). Они загружаются напрямую с {host}, поэтому F-Droid и другие магазины приложений их не проверяют."
-  Browser Not Allowed To Download: "Mozilla разрешает скачивать свои языковые модели только в Firefox и Safari. Откройте веб-приложение в одном из них, чтобы переводить на устройстве."
 Invidious:
   Errors:
     Not configured: Инстанс Invidious не настроен. Выберите его в Настройки → Дополнительно.
@@ -4048,136 +3700,6 @@ Removed Videos:
     Private: "{channel} сделал видео приватным"
     Unlisted: "{channel} убрал видео из списков"
     Unavailable: Видео с канала {channel} больше недоступно
-Twitch Account:
-  Message Unconfirmed: "Twitch не подтвердил сообщение, поэтому оно могло не отправиться."
-  Send a Message: Отправить сообщение как {name}
-  Send: Отправить
-  Follow Failed: "Не удалось начать отслеживать {name} на Twitch: {error}"
-  Unfollow Failed: "Не удалось перестать отслеживать {name} на Twitch: {error}"
-  Follows Synced: "Отслеживаемые каналы синхронизированы с Twitch: добавлено {added}, удалено {removed}"
-  Channel Points: "Баллы канала"
-  Points Balance: "{name}: {points}"
-  Highlight My Message: "Выделить моё сообщение"
-  Send a Message in Sub-Only Mode: "Отправить сообщение в режиме только для подписчиков"
-  Unlock a Random Sub Emote: "Открыть случайный смайлик подписчика"
-  Choose an Emote to Unlock: "Выбрать смайлик для разблокировки"
-  Modify a Single Emote: "Изменить один смайлик"
-  Emote Modifiers:
-    Black and White: "Чёрно-белый"
-    Horizontal Flip: "Отражённый по горизонтали"
-    Sunglasses: "Солнцезащитные очки"
-    Squished: "Сплющенный"
-    Thinking: "Задумчивый"
-  Reward Paused: "Приостановлено"
-  Reward Sold Out: "Закончилось на этой трансляции"
-  Reward Cooldown: "Перезарядка"
-  Reward Subscribers Only: "Только для подписчиков"
-  Reward No Emotes: "У вас уже есть все смайлики"
-  Reward Loading: "Загрузка…"
-  Reward Emotes Failed: "Не удалось загрузить ваши смайлики"
-  Reward Message: "Ваше сообщение"
-  Redeem for: "Получить за {points}"
-  No Rewards: "Сейчас этот канал не предлагает наград за баллы канала."
-  Rewards Failed: "Не удалось загрузить награды: {error}"
-  Not Enough Points: "У вас недостаточно баллов для этой награды."
-  Reward Changed: "Канал изменил эту награду. Проверьте её и попробуйте снова."
-  Redeem Failed: "Не удалось получить награду: {error}"
-  Reward Redeemed: "Получено: {reward}"
-  Emote Unlocked: "Смайлик {emote} открыт"
-Twitch Chat:
-  Reply To: 'Ответить {name}'
-  Replying To: 'Ответ {name}'
-  Cancel Reply: 'Отменить ответ'
-  Show Thread: 'Показать ветку'
-  Thread: 'Ветка'
-  Thread Start Missing: 'Эта ветка началась до того, как вы открыли чат.'
-  Mention Suggestions: 'Варианты упоминаний'
-  Followers Only: "Чат только для фолловеров"
-  Followers Only For: "Чат только для фолловеров, минимальное время отслеживания: {duration}"
-  Subscribers Only: "Чат только для подписчиков"
-  Verified Accounts Only: "Только подтверждённые аккаунты"
-  Emote Only: "Чат только со смайликами"
-  Unique Messages: "Только уникальные сообщения"
-  Slow Mode: "Медленный режим: {duration} между сообщениями"
-  Shared Chat: "Общий чат"
-  Sent In: "Отправлено в чате {name}"
-  Message Deleted: "Сообщение удалено модератором"
-  Chat Cleared: "Модератор очистил чат."
-  Notices:
-    Subscribed: '{name} оформляет подписку уровня {tier}.'
-    Subscribed With Prime: '{name} оформляет подписку с Prime.'
-    Subscription Months: 'Подписка оформлена уже {count} месяц. | Подписка оформлена уже {count} месяца. | Подписка оформлена уже {count} месяцев.'
-    Gifted Subscription: '{name} дарит подписку уровня {tier} пользователю {recipient}.'
-    Gifting Subscriptions: '{name} дарит сообществу {count} подписку уровня {tier}. | {name} дарит сообществу {count} подписки уровня {tier}. | {name} дарит сообществу {count} подписок уровня {tier}.'
-    Raid: '{name} устраивает рейд с {count} зрителем. | {name} устраивает рейд с {count} зрителями. | {name} устраивает рейд с {count} зрителями.'
-    New Chatter: '{name} здесь впервые. Поздоровайтесь!'
-    Watch Streak: '{name} смотрит уже {count} трансляцию подряд. | {name} смотрит уже {count} трансляции подряд. | {name} смотрит уже {count} трансляций подряд.'
-    Bits Badge: '{name} получает новый значок {count} Bits!'
-    Announcement: 'Объявление'
-    Anonymous Gifter: 'Анонимный зритель'
-    Timed Out: 'Пользователь {name} получает тайм-аут на {duration}.'
-    Banned: 'Пользователь {name} заблокирован.'
-    Gift Upgrade: "{name} продолжает подарочную подписку от {gifter}."
-    Anonymous Gift Upgrade: "{name} продолжает подарочную подписку от анонимного зрителя."
-    Prime Upgrade: "{name}: подписка Prime повышена до уровня {tier}."
-    Paying Forward: "{name} передаёт подарочную подписку дальше — сообществу."
-    Paying Forward To: "{name} передаёт подарочную подписку дальше — пользователю {recipient}."
-  First Message: 'Первое сообщение'
-  Highlighted Message: 'Выделенное сообщение'
-  Redeemed Reward: 'Активирована награда «{reward}»'
-  Redeemed A Reward: 'Активирована награда'
-  Account Created: 'Аккаунт создан {date}'
-  Following Since: 'Отслеживает с {date}'
-  Subscribed Months: 'Подписка: {count} месяц | Подписка: {count} месяца | Подписка: {count} месяцев'
-  Mention: 'Упомянуть'
-  Open Channel: 'Открыть канал'
-  Messages In This Chat: 'Сообщения в этом чате'
-  No Messages In This Chat: 'С тех пор как вы открыли чат, от {name} не было сообщений.'
-  Emote Suggestions: 'Варианты эмоутов'
-  Command Suggestions: 'Варианты команд'
-  Commands:
-    Me: 'Отправить сообщение цветом вашего имени'
-    Color: 'Изменить цвет вашего имени, например /color HotPink или /color #1E90FF'
-  Color Changed: 'Цвет вашего имени теперь {color}.'
-  Color Failed: 'Не удалось изменить цвет имени: {error}'
-  Characters Left: 'Остался {count} символ | Осталось {count} символа | Осталось {count} символов'
-  Chat Notices:
-    Followers Only: "Этот чат только для отслеживающих. Начните отслеживать {channel}, чтобы писать в чат."
-    Followers Only Followed: "Минимальный срок отслеживания {channel} для участия в этом чате: {duration}."
-    Subscribers Only: "Этот чат только для подписчиков. Оформите подписку на {channel}, чтобы писать в чат."
-    Emote Only: "В этом чате включён режим «только смайлики», поэтому сообщения могут содержать только смайлики."
-    Slow Mode: "В этом чате включён медленный режим. Время до следующего сообщения: {duration}."
-    Unique Only: "В этом чате разрешены только уникальные сообщения, а ваше уже отправлялось ранее."
-    Duplicate: "Сообщение не отправлено: оно совпадает с тем, что вы отправили менее 30 секунд назад."
-    Rate Limited: "Сообщение не отправлено: вы отправляете сообщения слишком часто."
-    Timed Out: "Вы временно заблокированы. Осталось: {duration}."
-    Banned: "Вы заблокированы в чате {channel}."
-    Channel Suspended: "Этот канал не существует или заблокирован."
-    Verified Email: "В этом чате требуется подтверждённый адрес электронной почты. Подтвердить его можно в настройках безопасности Twitch."
-    Verified Phone: "В этом чате требуется подтверждённый номер телефона. Подтвердить его можно в настройках безопасности Twitch."
-    Held: "Модераторы проверяют ваше сообщение, поэтому оно ещё не отправлено."
-    Rejected: "Сообщение не отправлено из-за настроек модерации канала."
-    Not In Good Standing: "Сообщение не отправлено: у вашей учётной записи плохая репутация на этом канале."
-    No Permission: "У вас нет прав на это действие."
-    Bad Characters: "Сообщение не отправлено: оно содержит символы, которые Twitch не может обработать."
-    Unknown Command: "Twitch не знает эту команду."
-  Translate Your Messages: "Переводить ваши сообщения"
-  Stop Translating Your Messages: "Перестать переводить ваши сообщения"
-  Translate Into: "Переводить на"
-  Sends As: "Будет отправлено:"
-  Translation Preview Hint: "Ваши сообщения отправляются на этом языке."
-  Translation Failed: "Ваше сообщение не отправлено, так как его не удалось перевести: {error}"
-  Edit Translation: "Изменить перевод"
-  Edited Translation Hint: "Ваш изменённый перевод отправляется как есть."
-  Translation Preview Hint YouTube: "«Отправить» переводит ваше сообщение с помощью YouTube и показывает его здесь. Нажмите «Отправить» ещё раз, чтобы отправить его."
-Emote Picker:
-  Emotes: Эмоуты
-  Search Emotes: Поиск эмоутов
-  No Emotes Found: Эмоуты не найдены
-  Subscriber Emote: "{name}, для подписчиков уровня {tier}"
-  Follower Emote: "{name}, для фолловеров"
-  Search Results: 'Результаты поиска'
-  Frequently Used: 'Часто используемые'
 Hashtag:
   Load Error: Не удалось загрузить видео с этим хештегом.
 Date Picker:

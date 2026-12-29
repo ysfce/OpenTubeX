@@ -24,7 +24,7 @@ Forward: 'Вперёд'
 # Anything shared among components / views should be put here
 Global:
   Videos: 'Видео'
-  Shorts: Шортс
+  Shorts: Shorts
   Live: Трансляции
   Posts: Записи
   Sort By: Сортировать по
@@ -45,7 +45,7 @@ Search / Go to URL: 'Поиск / Перейти по адресу'
 Search Filters:
   Search Filters: 'Фильтры поиска'
   Prioritize:
-    Most Relevant: 'Наиболее актуальным'
+    Most Relevant: Наиболее актуальные
     Prioritize: Приоритет
     Popularity: Популярность
   Time:
@@ -120,7 +120,7 @@ User Playlists:
   Playlist Name: Название плейлиста
   Copy Playlist: Скопировать плейлист
   Delete Playlist: Удалить плейлист
-  Are you sure you want to delete this playlist? This cannot be undone: Вы действительно хотите удалить этот плейлист? Это действие нелья отменить.
+  Are you sure you want to delete this playlist? This cannot be undone: Вы действительно хотите удалить этот плейлист? Это действие нельзя отменить.
   Sort By:
     NameAscending: А-Я
     NameDescending: Я-А
@@ -149,11 +149,11 @@ User Playlists:
       This playlist is now used for quick bookmark: Этот плейлист теперь используется для быстрого создания закладок
       This playlist is now used for quick bookmark instead of {oldPlaylistName}. Click here to undo: Этот плейлист теперь используется для закладок вместо {oldPlaylistName}. Нажмите здесь, чтобы отменить
       This playlist is already being used for quick bookmark.: Этот плейлист уже используется для быстрого создания закладок.
-      This playlist has a video with a duration error: Этот плейлист содержит хотя-бы одно видео без указанной продолжительности, он будет отсортирован как если бы их продолжительность была равна нулю.
+      This playlist has a video with a duration error: Этот плейлист содержит хотя бы одно видео без указанной продолжительности, он будет отсортирован как если бы их продолжительность была равна нулю.
       Video has been removed. Click here to undo.: Видео было удалено. Нажмите здесь, чтобы отменить просмотр.
     Search for Videos: Поиск видео
   AddVideoPrompt:
-    N playlists selected: '{playlistCount} выбрано'
+    N playlists selected: "{playlistCount} Выбрано"
     Search in Playlists: Поиск в плейлистах
     Save: Сохранить
     Toast:
@@ -246,7 +246,7 @@ Settings:
       Open Link: Переходить по ссылке
       External Link Handling: Обращение со сторонними ссылками
     Auto Load Next Page:
-      Label: Авто-загрузка следующей страницы
+      Label: Автозагрузка следующей страницы
       Tooltip: Автоматическая загрузка дополнительных страниц и комментариев.
     Open Deep Links In New Window: Открыть URL-адреса, переданные в OpenTubeX, в новом окне
     Minimize to system tray: Сворачивать в область уведомлений
@@ -260,7 +260,7 @@ Settings:
       Light: 'Светлая'
       Dracula: 'Дракула'
       System Default: Системная
-      Catppuccin Mocha: Катпучино Мока
+      Catppuccin Mocha: Catppuccin Mocha
       Pastel Pink: Пастельно-розовый
       Hot Pink: Ярко-розовый
       Nordic: Северный
@@ -268,7 +268,7 @@ Settings:
       Solarized Light: Solarized Светлый
       Gruvbox Dark: Gruvbox Темный
       Gruvbox Light: Gruvbox Светлый
-      Catppuccin Frappe: Катпучино Фраппе
+      Catppuccin Frappe: Catppuccin Frappe
       Everforest Dark Hard: Everforest Тёмный Глубокий
       Everforest Dark Medium: Everforest Тёмный Средний
       Everforest Dark Low: Everforest Тёмный Лёгкий
@@ -370,6 +370,10 @@ Settings:
     Hide Side Bar Labels: Скрыть надписи боковой панели
     Hide OpenTubeX Header Logo: Скрыть значок OpenTubeX
   Player Settings:
+    Sections:
+      Video and Audio: Видео и аудио
+    Player Controls:
+      Audio: Аудио
     Player Settings: 'Проигрыватель'
     Play Next Video: 'Автоматическое воспроизведение рекомендуемых видеороликов'
     Turn on Subtitles by Default: 'Субтитры по умолчанию включены'
@@ -378,11 +382,14 @@ Settings:
     Autoplay Playlists: 'Автовоспроизведение видео из плейлиста'
     Enable Theatre Mode by Default: 'Включать режим широкого экрана'
     Default Volume: 'Громкость по умолчанию'
+    Voice-over Translation:
+      Supported Source Languages: "Поддерживаемые языки оригинала: русский, английский, китайский, корейский, арабский, французский, итальянский, испанский, немецкий и японский."
+      Russian: Русский
     Default Playback Rate: 'Скорость воспроизведения по умолчанию'
     Default Media Format:
       Dash Formats: 'DASH форматы'
       Legacy Formats: 'Устаревшие форматы'
-      Audio Formats: 'Звуковые форматы'
+      Audio Formats: Только аудио
       Default Media Format: Формат медиа по умолчанию
     Default Quality:
       Default Quality: 'Качество по умолчанию'
@@ -534,7 +541,7 @@ Settings:
     Display Titles Without Excessive Capitalisation: Отображать заголовки без сплошных заглавных букв и знаков препинания
     Hide Featured Channels: Скрыть избранные каналы
     Hide Channel Playlists: Скрыть вкладку "Плейлисты" канала
-    Hide Channel Shorts: Скрыть вкладку "Шортс" канала
+    Hide Channel Shorts: Скрыть вкладку "Shorts" канала
     Sections:
       Side Bar: Боковая Панель
       Channel Page: Страница Канала
@@ -545,7 +552,7 @@ Settings:
     Hide Subscriptions Videos: Скрыть видео из подписок
     Hide Subscriptions Live: Скрыть трансляции из подписок
     Hide Channel Podcasts: Скрыть вкладку "Подкасты" канала
-    Hide Subscriptions Shorts: Скрыть шортсы из подписок
+    Hide Subscriptions Shorts: Скрыть Shorts из подписок
     Hide Profile Pictures in Comments: Скрыть изображения профилей в комментариях
     Hide Channels Invalid: Указанный ID канала недействителен
     Hide Channels Disabled Message: Некоторые каналы были заблокированы по ID и не были обработаны. Функция заблокирована, пока эти идентификаторы обновляются
@@ -706,7 +713,7 @@ Channel:
     Live: Трансляции
     This channel does not currently have any live streams: На этом канале в настоящее время нет прямых трансляций
   Shorts:
-    This channel does not currently have any shorts: На этом канале пока что нет шортс
+    This channel does not currently have any shorts: На этом канале пока что нет Shorts
   Podcasts:
     Podcasts: Подкасты
     This channel does not currently have any podcasts: На этом канале пока нет подкастов
@@ -807,7 +814,7 @@ Video:
       CodecAudio: 'Кодек: {audioCodec} ({audioItag})'
       Stats: Статистики
       Video ID: 'ID Видео: {videoId}'
-      Media Formats: 'Медиа Форматы: {formats}'
+      Media Formats: "Медиаформаты: {formats}"
       Buffered: 'Буферизовано: {bufferedPercentage}%'
       Dropped Frames / Total Frames: 'Пропущенные кадры: {droppedFrames} / Всего кадров: {totalFrames}'
       CodecsVideoAudio: 'Кодеки: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
@@ -816,7 +823,7 @@ Video:
       Bitrate: 'Битрейт: {bitrate} кбит/с'
       Volume: 'Громкость: {volumePercentage}%'
       Bandwidth: 'Пропускная способность: {bandwidth} кбит/с'
-    You appear to be offline: Похоже, вы Оффлайн.
+    You appear to be offline: Похоже, вы офлайн.
     Skipped segment: 'Пропущено: {segmentCategory}'
     Playback will resume automatically when your connection comes back: Воспроизведение будет возобновлено автоматически, когда соединение будет восстановлено.
     Audio Tracks: Аудиодорожки
@@ -883,8 +890,8 @@ Change Format:
   Change Media Formats: 'Изменить форматы видео'
   Use Dash Formats: 'Использовать форматы DASH'
   Use Legacy Formats: 'Использовать устаревшие форматы'
-  Use Audio Formats: 'Использовать звуковые форматы'
-  Audio formats are not available for this video: Звуковые форматы недоступны для этого видео
+  Use Audio Formats: Использовать аудио форматы
+  Audio formats are not available for this video: Аудиоформаты недоступны для этого видео
   Dash formats are not available for this video: Форматы DASH недоступны для этого видео
   Legacy formats are not available for this video: Устаревшие форматы недоступны для этого видео
 Share:
@@ -922,7 +929,7 @@ Comments:
   Hearted: С сердечком
   Subscribed: Подписан(а)
   There are no comments available for this post: Для этой записи нет доступных комментариев
-  Hide {replyCount} replies: Скрыть 1 ответ | Скрыть {replyCount} ответа(ов)
+  Hide {replyCount} replies: Скрыть 1 ответ | Скрыть {replyCount} ответов
   View 1 reply from {channelName}: Смотреть 1 ответ от {channelName}
   View {replyCount} replies from {channelName} and others: Смотреть {replyCount} ответа(ов) от {channelName} и других
   Loading replies: Загрузка ответов...
@@ -930,9 +937,9 @@ Comments:
 Up Next: 'Следующий'
 
 # Toast Messages
-Local API Error (Click to copy): 'Ошибка локального набора функций (Нажмите, чтобы скопировать)'
-Invidious API Error (Click to copy): 'Ошибка набора функций Invidious (Нажмите, чтобы скопировать)'
-Falling back to Invidious API: 'Возврат к набору функций Invidious'
+Local API Error (Click to copy): Ошибка локального API (Нажмите, чтобы скопировать)
+Invidious API Error (Click to copy): Ошибка Invidious API (Нажмите, чтобы скопировать)
+Falling back to Invidious API: Возврат к Invidious API
 Falling back to Local API: 'Возврат к локальному набору функций'
 Loop is now disabled: 'Повторение теперь отключено'
 Loop is now enabled: 'Повторение теперь включено'
@@ -945,7 +952,7 @@ Canceled next video autoplay: 'Отменено автовоспроизведе
 
 Yes: 'Да'
 No: 'Нет'
-Locale Name: Русский
+Locale Name: Английский (США)
 Profile:
   '{profile} is now the active profile': Теперь {profile} активный профиль
   Your default profile has been changed to your primary profile: Профиль по умолчанию был изменен на ваш основной
@@ -981,7 +988,7 @@ Profile:
   Profile Filter: Фильтр профилей
   Profile Settings: Профиль
   Toggle Profile List: Переключить список профилей
-  Create Profile Name: Создать название профия
+  Create Profile Name: Создать название профиля
   Profile Name: Название профиля
   Edit Profile Name: Изменить название профиля
   Close Profile Dropdown: Закрыть выпадающий список профилей
@@ -1001,9 +1008,9 @@ Tooltips:
     External Link Handling: "Выберите действие при нажатии на ссылку, которая не может быть открыта во OpenTubeX.\nПо умолчанию, OpenTubeX откроет ссылку в браузере по умолчанию.\n"
     Open Deep Links In New Window: URL-адреса, передаваемые OpenTubeX, например, с помощью расширений браузера или аргументов командной строки, открываются в новом окне.
   Subscription Settings:
-    Fetch Feeds from RSS: Если эта настройка включена, OpenTubeX будет получать вашу ленту подписок с помощью RSS, вместо метода по умолчанию. RSS работает быстрее и предотвращает блокировку IP, но не предоставляет определённую информацию, такую как продолжительность видео , статус прямого эфира или публикации
+    Fetch Feeds from RSS: Если эта настройка включена, OpenTubeX будет получать вашу ленту подписок с помощью RSS, вместо метода по умолчанию. RSS работает быстрее и предотвращает блокировку IP, но не предоставляет определённую информацию, такую как продолжительность видео, статус прямого эфира или публикации
   Player Settings:
-    Default Media Format: Устанавливает форматы, используемые при воспроизведении видео. Формат DASH может воспроизводить более высокое качество. Устаревшие форматы ограничены пределом в 360p, но используют меньшую пропускную способность. Звуковые форматы — только звуковые потоки.
+    Default Media Format: Устанавливает форматы, используемые при воспроизведении видео. Формат DASH может воспроизводить более высокое качество. Устаревшие форматы ограничены пределом в 360p, но используют меньшую пропускную способность. Аудио форматы — это потоки только с аудио.
     Proxy Videos Through Invidious: Будет подключаться к Invidious для показа видео вместо прямого подключения к YouTube.
     Scroll Playback Rate Over Video Player: Пока указатель мыши находится над видео, нажмите и удерживайте клавишу Control (клавиша Command на Mac) и прокрутите колесо мыши вперед или назад, чтобы изменять скорость воспроизведения. Нажмите и удерживайте клавишу Control (клавиша Command на Mac) и щелкните левой кнопкой мыши, чтобы быстро вернуться к обычной скорости воспроизведения (1x, если она не была изменена в настройках).
     Skip by Scrolling Over Video Player: Используйте колесо прокрутки, чтобы пропустить видео в стиле MPV.
@@ -1021,7 +1028,7 @@ Tooltips:
     Hide Channels: Введите ID канала, чтобы скрыть все видео, плейлисты и сам канал от появления в результатах поиска, трендах, самых популярных и рекомендуемых. Введенный ID канала должен полностью совпадать и чувствителен к регистру.
     Hide Subscriptions Live: Эта настройка переопределена общей настройкой «{appWideSetting}», в подразделе «{subsection}» раздела «{settingsSection}»
     Hide Videos, Playlists and Channels Containing Text: 'Вставьте слово, часть слова, или выражение (вне зависимости от регистра), чтобы скрыть все видео и плейлисты, в чьих названиях содержится что-либо вставленное сюда; за исключением только: истории, плейлистов и видео в плейлистах.'
-    Hide Videos on Watch: Скрывает просмотренные видео из вкладок Видео, Шортс и Трансляции на страницах подписок и индивидуальных каналов. Это не влияет на Главную вкладку на страницах каналов
+    Hide Videos on Watch: Скрывает просмотренные видео из вкладок Видео, Shorts и Трансляции на страницах подписок и индивидуальных каналов. Это не влияет на Главную вкладку на страницах каналов
   SponsorBlock Settings:
     UseDeArrowTitles: Заменить пользовательски-размещённые заголовки на заголовки, предоставляемые «DeArrow».
     UseDeArrowThumbnails: Заменить миниатюры видео на миниатюры от DeArrow.
@@ -1038,12 +1045,12 @@ Search Bar:
   Open Search Container: Открыть поле поиска
   Search: Поиск
 Are you sure you want to open this link?: Вы действительно хотите открыть эту ссылку?
-Screenshot Success: Сохраненный скриншот
+Screenshot Success: Скриншот сохранён
 Screenshot Error: Не удалось сделать скриншот. {error}
 New Window: Новое окно
 Channels:
   Title: Список каналов
-  Count: '{number} канал(ов) найдено.'
+  Count: "{number} 1 канал(ов) найден(о)."
   Empty: Ваш список каналов на данный момент пуст.
   Channels: Каналы
   Search bar placeholder: Поиск каналов
@@ -1059,14 +1066,14 @@ Ok: Хорошо
 Hashtag:
   Hashtag: Распределительная метка
   This hashtag does not currently have any videos: Этой распределительной метки пока нет ни у одного видео
-Channel Unhidden: '{channel} удалён из канального фильтровщика'
-Channel Hidden: '{channel} добавлен в канальный фильтровщик'
+Channel Unhidden: "{channel} удалён из фильтра каналов"
+Channel Hidden: "{channel} добавлен в фильтр каналов"
 Age Restricted:
   This channel is age restricted: Канал с возрастным ограничением
   This video is age restricted: Видео с возрастным ограничением
 Tag already exists: «{tagName}» метка уже существует
 Search character limit: Поисковый запрос превышает лимит в {searchCharacterLimit} символов
-Moments Ago: несколько минут назад
+Moments Ago: несколько секунд назад
 Yes, Delete: Да, удалить
 Yes, Restart: Да, перезагрузка
 Yes, Open Link: Да, открыть ссылку
@@ -1100,9 +1107,9 @@ Keys:
   shift: Shift
   enter: Enter
   plus: Плюс
-Right-click or hold to see history: ПКМ или удерживать чтобы посмотреть историю
+Right-click or hold to see history: ПКМ или удерживать, чтобы посмотреть историю
 KeyboardShortcutPrompt:
-  Captions: Включение/выключение титров
+  Captions: Включение/выключение субтитров
   Focus Secondary Search: Сосредоточьтесь на вторичной строке поиска (если она есть)
   Picture in Picture: Переключение режима картинка в картинке
   Large Rewind: Перемотка на 10 секунд / Перемотка видео на основе текущей скорости воспроизведения видео
@@ -1116,14 +1123,14 @@ KeyboardShortcutPrompt:
     Video:
       Playback: 'Видео: Воспроизведение'
       General: 'Видео: Общее'
-  Show Keyboard Shortcuts: Показать сочетания клавиш
-  History Backward: Вернуться на одну страницу
-  Keyboard Shortcuts: Ярлыки клавиатуры
-  History Forward: Переместить одну страницу
+  Show Keyboard Shortcuts: Показать горячие клавиши
+  History Backward: Назад
+  Keyboard Shortcuts: Горячие клавиши
+  History Forward: Вперёд
   New Window: Создать новое окно
   Navigate to Settings: Перейдите на страницу Настройки
-  Navigate to History: Перейдите на страницу История
-  Refresh: Обновляйте ленту с последними материалами
+  Navigate to History: Перейдите на страницу Историй
+  Refresh: Обновить ленту
   Stats: Показать статистику видео
   Fullscreen: Переключить полноэкранный режим
   Close Window: Закрыть окно
@@ -1155,7 +1162,7 @@ KeyboardShortcutPrompt:
 Description:
   Expand Description: '...больше'
   Collapse Description: Показать меньше
-Autoplay Interruption Timer: Автоигра отменена из-за {autoplayInterruptionIntervalHours} часов бездействия
+Autoplay Interruption Timer: Автовоспроизведение отменена из-за {autoplayInterruptionIntervalHours} часов бездействия
 shortcutLabelSeparator: ｜
 Compact side navigation: Свернуть боковую панель
 Expand side navigation: Развернуть боковую панель
@@ -1163,16 +1170,482 @@ New Tab: Новая вкладка
 Close Tab: Закрыть вкладку
 Close Confirmation:
   Title: Выйти из OpenTubeX?
-  Message: Вы уверены что хотите выйти из OpenTubeX?
+  Message: Вы уверены, что хотите выйти из OpenTubeX?
   Quit: Выйти
   Never Ask Again: Больше не спрашивать
 Find in page: Найти на странице
-Previous match: Предидущий результат
+Previous match: Предыдущий результат
 Next match: Следующий результат
 Close find bar: Закрыть панель поиска
 No matches: Результатов не найдено
 Downloads:
   Download: Скачать
+  Audio: Аудио
+  Audio Codec: Аудиокодек
+  Additional yt-dlp Arguments: Дополнительные аргументы yt-dlp
+  Template Name: Название шаблона
+  Save Template: Сохранить шаблон
+  Delete Template: Удалить шаблон
+  Template Saved: Сохранён шаблон загрузки "{name}"
+  Template Name Exists: Шаблон загрузки с именем "{name}" уже существует.
+  Choose Folder: Сменить
+  Select Folder: Выбрать папку
+  Folder Required: Выберите папку для загрузки, чтобы включить скачивание.
+  System Downloads Folder: Системная папка Загрузки
+  App Folder: Папка приложения в Файлах
+  Processing: Обработка…
+  Activity:
+    Setting Up Tools: Настройка yt-dlp и FFmpeg…
+    Fetching Info: Загрузка сведений о видео…
+    Solving Challenge: Решение проверки YouTube…
+    Retrying: Повторная попытка после ошибки (попытка {attempt})…
+    Waiting: Ожидание {seconds} секунду… | Ожидание {seconds} секунд…
+    Downloading Video: Загрузка видео
+    Downloading Audio: Загрузка аудио
+    Merging: Объединение видео и аудио…
+    Converting Audio: Конвертация аудио…
+    Converting Video: Конвертация видео…
+    Embedding Subtitles: Встраивание субтитров…
+    Embedding Cover Art: Встраивание обложки…
+    Adding Metadata: Добавление метаданных…
+    Fetching Segments: Получаем сегменты SponsorBlock…
+    Removing Segments: Удаляем сегменты…
+    Splitting Chapters: Разделяем на главы…
+    Converting Subtitles: Конвертируем субтитры…
+    Converting Cover Art: Конвертируем обложку…
+    Joining Files: Объединяем файлы…
+    Saving Chat: Сохраняем повтор чата…
+    Moving Files: Перемещаем файлы…
+    Saving: Сохраняем в папку загрузок…
+    Fixing File: Исправляем медиафайл…
+    Time Left: Осталось {time}
+  Log:
+    Show: Показать журнал yt-dlp
+    Title: Журнал yt-dlp
+    Loading: Загрузка журнала…
+    Empty: yt-dlp пока ничего не вывел.
+    Unavailable: Эта запись журнала больше недоступна. OpenTubeX хранит журналы только до своего закрытия.
+    Copied: Журнал скопирован
+  Queued: В очереди
+  Queued Position: В очереди, позиция {position}
+  Waiting for Unmetered Network: Ожидание сети без ограничения трафика
+  Waiting for Charging: Ожидание зарядного устройства
+  Paused: Приостановлено
+  Pausing: Текущая задача будет завершена, после чего очередь будет приостановлена.
+  Download Complete: Загрузка завершена
+  Download Cancelled: Загрузка отменена
+  Download Failed: Ошибка загрузки
+  File Name Shortened: Имя файла было сокращено, так как название видео слишком длинное.
+  Some Videos Not Downloaded: Некоторые видео из этого плейлиста не удалось скачать.
+  Playlist Video Position: Видео {index} из {count}
+  Videos Selected: "Видео: выбрано {selected} из {total}"
+  Loading Remaining Videos: Загрузка оставшихся видео…
+  Unloaded Videos Excluded: Некоторые видео не удалось загрузить. Они будут скачаны только в том случае, если выбраны все видео.
+  Too Many Videos Selected: Выберите до {max} видео или все сразу.
+  Videos in Progress: Видео в процессе
+  Insufficient Disk Space: Недостаточно места на диске. Требуется около {required}, доступно {available}.
+  Unknown Download Size: Размер загрузки неизвестен. На целевой файловой системе доступно {available}.
+  Disk Space Check Unavailable: Доступное место на диске не удалось проверить перед началом этой загрузки.
+  Download Failure Hint: Проверьте {issuesLink}, затем попробуйте переключить канал yt-dlp на Nightly или Master в разделе Настройки → Дополнительно → Внешнее ПО.
+  yt-dlp YouTube Issues: недавние проблемы yt-dlp с YouTube
+  Automatic Download Started: Автоматическая загрузка начата
+  Automatic Download Started Body: Скачивание "{title} с канала {channel} выполняется в фоновом режиме.
+  Automatic Download Complete: Автоматическая загрузка завершена
+  Automatic Download Failed: Ошибка автоматической загрузки
+  Automatic Download Could Not Start: Не удалось запустить автоматическую загрузку "{title}".
+  Automatic Download Skipped: Пропущено фильтрами автозагрузки
+  Cancel Download: Отменить загрузку
+  yt-dlp Not Found: yt-dlp не найден. Установите его или укажите путь к нему в разделе Настройки → Дополнительно → Внешнее ПО
+  Download Complete Template: Загрузка "{title}" завершена
+  Download Failed Template: Не удалось загрузить "{title}"
+  Templates:
+    Video Best: Видео - Лучшее качество
+    Video Resolution: Видео - {resolution}
+    Audio Best: Аудио - Лучшее качество
+    Audio Format: Аудио - {format}
+    Subtitles Format: Субтитры - {format}
+Theme Discovery:
+  Discover Themes: Найти темы
+  Refresh: Обновить
+  View on GitHub: Открыть на GitHub
+  Load Error: Не удалось загрузить темы. Попробуйте обновить страницу.
+  Loading: Загрузка...
+  No Themes: Темы для установки не найдены.
+  No Preview: Скриншот недоступен
+  Load More: Показать больше
+  Applied: Применено
+  Apply Theme: Применить тему
+  Install and Apply: Установить и применить
+  Update and Apply: Обновить и применить
+Connection:
+  Offline: Нет подключения
+  Reconnecting: Соединение потеряно. Повторное подключение…
+  Back Online: Снова в сети
+App Icon:
+  Restart: Перезапустить приложение
+  Saved Message: Значок сохранён. Лаунчеру может понадобиться некоторое время, чтобы обновиться.
+  Title: Значок приложения
+  Error: Не удалось загрузить или сменить значок приложения
+  App Menu Hint: Значок также меняется в меню приложений и на панели задач.
+  Running Only Hint: Применяется к открытым окнам. Панель задач, панель приложений или панель запуска может продолжать показывать исходный значок.
+  Windows Hint: Также меняет ярлыки OpenTubeX. Закреплённые значки на панели задач обновятся после выхода из системы или перезагрузки Windows.
+App Lock:
+  Title: Блокировка приложения
+  Enable: Требовать блокировку экрана
+  Lock After: Заблокировать через
+  Immediately: Немедленно
+  1 Minute: 1 минут
+  5 Minutes: 5 минут
+  15 Minutes: 15 минут
+  1 Hour: 1 час
+  Unavailable: Для блокировки приложения сначала задайте блокировку экрана в настройках Android.
+  Error: Не удалось изменить блокировку приложения
+  Locked: OpenTubeX заблокирован
+  Unlock: Разблокировать
+  Prompt Title: Разблокировать OpenTubeX
+Tray:
+  Hide All Windows: Скрыть все окна
+  Show All Windows: Показать все окна
+Tray Icon:
+  Title: Значок в области уведомлений
+  Follow App Theme: Следовать теме приложения
+  Monochrome: Монохромный
+Form Inputs:
+  Browse: Обзор…
+  Use Default Path: Использовать по умолчанию
+  Enter Password Hint: Введите пароль
+  Enter Username Hint: Введите имя пользователя
+  Vault Name Hint: Введите имя хранилища
+  Choose Password Hint: Выберите пароль
+  Confirm Password Hint: Повторите новый пароль
+  Encryption Passphrase Hint: Введите кодовую фразу шифрования
+  Show Password: Показать пароль
+  Hide Password: Скрыть пароль
+  Search Text Hint: Введите поисковые запросы
+  Playlist Description Hint: Опишите этот плейлист
+  Filename Preview: Предпросмотр имени файла
+  Enter Channels: Введите каналы
+  Enter Text: Введите текст
+  Video URL: Ссылка на видео или плейлист
+  Paste Link: Вставьте ссылку на видео или плейлист
+  Example: "Например: {example}"
+  No Minimum: Минимум не задан
+  No Maximum: Максимум не задан
+  Any Age: Любая дата
+  Included Terms Example: "Например: руководство, обзор"
+  Excluded Terms Example: "Например: трейлер, превью"
+  Global Arguments Hint: Необязательные аргументы для каждой загрузки
+  Unlimited Hint: 0 — без ограничений
+  Add Argument: Добавить аргумент
+  Template Name Example: "Например: только аудио"
+  Download Arguments Hint: Необязательные аргументы для этой загрузки
+  Generated ID Hint: Оставьте поле пустым, чтобы создать идентификатор
+  Default Value: "По умолчанию: {value}"
+Storage Startup Error:
+  Title: Не удалось загрузить данные приложения
+  Message: Освободите место на устройстве и попробуйте снова. Синхронизация приостановлена, пока ваши данные не загрузятся.
+  Web Message: Если OpenTubeX открыт в другой вкладке, закройте её и попробуйте снова.
+  Insecure Web Message: OpenTubeX может сохранять ваши данные только тогда, когда он открыт по HTTPS или на localhost. Откройте этот адрес с https://.
+  Unavailable Web Message: Вашему браузеру не удаётся открыть хранилище для этого сайта. Сбой или отключение питания может его повредить, а браузер может блокировать данные сайта здесь. Очистка данных этого сайта в браузере исправляет повреждённое хранилище, но удаляет библиотеку, сохранённую в этом браузере. Если у вас есть резервная копия или вы используете синхронизацию, восстановите библиотеку из них после очистки.
+  Details: Подробнее
+  Retry: Повторить
+  In Use Title: OpenTubeX уже открыт в другой вкладке
+  In Use Message: OpenTubeX можно использовать только в одной вкладке одновременно. Если использовать его здесь, он закроется в другой вкладке.
+  Use Here: Использовать здесь
+Native Permissions:
+  Local Network Denied: Доступ к устройствам поблизости не разрешён.
+  Local Network: Обнаруживайте устройства в локальной сети, отправляйте на них видео и синхронизируйте настройки и данные между устройствами.
+Home Widgets:
+  Continue Watching: Продолжить просмотр
+  Continue Watching Description: Продолжить просмотр начатых видео
+  Continue Watching Empty: Здесь будут видео, которые вы начали смотреть
+  Quick Access: Быстрый доступ
+  Quick Access Description: Откройте до 4 выбранных страниц
+  Choose Pages: Выберите до 4 страниц
+  Pages: Страницы
+  Search: Поиск
+  Subscriptions: Подписки
+  Watch Later: Смотреть позже
+  History: История
+  Playlists: Плейлисты
+  Downloads: Скачанное
+  Watch Time: Время просмотра
+  Watch Time Description: Ваше время просмотра за последние 7 дней
+  Today: Сегодня
+  Last 7 Days: Последние 7 дней
+  Recent Downloads: Недавние загрузки
+  Recent Downloads Description: Воспроизведение скачанных видео
+  Recent Downloads Empty: Скачанные видео будут отображаться здесь
+Share Menu:
+  Save to Favorites: Добавить в «Избранное»
+  Save to Watch Later: Добавить в «Смотреть позже»
+  Save to Playlist: Добавить в плейлист
+  Save to Named Playlist: Добавить в {playlistName}
+  Add to Queue: Добавить в очередь
+  Download: Скачать
+  Open: Открыть в OpenTubeX
+  Cancel: Отменить
+  No Link: Этот материал не содержит ссылки.
+  Queued: OpenTubeX завершит это при следующем запуске.
+Mobile Navigation:
+  home: Главная
+  subscriptions: Подписки
+  userplaylists: Плейлисты
+  history: История
+  subscribedchannels: Каналы
+  trending: В тренде
+  popular: Популярное
+  stats: Статистика
+  twitch: Twitch
+  notes: Заметки
+  more: Ещё
+Installer:
+  Create Desktop Shortcut: Создать ярлык на рабочем столе
+Invidious Fallback Warning: Запрос идёт напрямую к YouTube, минуя ваш сервер Invidious, и раскрывает ваш IP-адрес.
+Yattee Fallback Warning: Запрос идёт напрямую к YouTube, минуя ваш сервер Yattee, и раскрывает ваш IP-адрес.
+Automatically unloaded to free memory: Выгружено автоматически, чтобы освободить память
+Digital Wellbeing:
+  Watch time limit almost reached: До дневного лимита времени просмотра осталось {duration}
+  Shorts limit almost reached: До дневного лимита Shorts осталось {duration}
+  Daily watch time limit reached: Достигнут дневной лимит просмотра
+  Daily Shorts limit reached: Достигнут дневной лимит Shorts
+  Watched today: Сегодня вы посмотрели {duration} видео.
+  Shorts watched today: Сегодня вы посмотрели Shorts общей длительностью {duration}.
+  15 More Minutes: Ещё 15 минут
+  Ignore for Today: Пропустить на сегодня
+  Not enough watch time left: На сегодня не осталось времени просмотра в рамках лимита
+  Not enough Shorts time left: На сегодня не осталось времени для Shorts
+  Video needs more time: Для этого видео нужно {needed}, но на сегодня осталось только {left} из дневного лимита.
+  Allow This Video: Разрешить просмотр этого видео
+  Time to take a break: Самое время отдохнуть
+  Watching for: Вы смотрите уже {duration}.
+  Time for bed: Пора спать
+  Bedtime started at: Режим отхода ко сну начался в {time}.
+  Remind Me in 10 Minutes: Напомнить через 10 минут
+  Skip Tonight: Пропустить сегодня вечером
+Platforms:
+  Tracks: Треки
+  Playlists: Плейлисты
+  Follower Count: 1 фолловер | {count} фолловеров
+  Open Website: Открыть на {platform}
+  Open Channel: Открыть канал на {platform}
+  Channel Not Found: Канал не найден.
+  Playlist Not Found: Плейлист не найден.
+  Load Error: Не удалось загрузить эту страницу с {platform}.
+  Empty Tab: Пока пусто.
+  Browser Check: "{platform} просит подтвердить, что вы человек, прежде чем показать эту страницу."
+  Verify: Подтвердить
+  Categories: Категории
+  Category Not Found: Эта категория не найдена.
+  Category Name Unavailable: Название категории недоступно
+  Category Tags: Теги категории
+  Stream Tags: Теги трансляции
+  Language: Язык
+  All Languages: Все языки
+  Other Language: Другие языки
+  American Sign Language: Американский жестовый язык (ASL)
+  Search Tags: Поиск тегов
+  Add Tag: Добавить тег
+  Remove Tag: Убрать {tag}
+  Sort:
+    Viewers: По зрителям (сначала больше)
+    Viewers Ascending: По зрителям (сначала меньше)
+    Started: Недавно начавшиеся
+    Relevance: Рекомендуемые
+    Published: Недавно опубликованные
+    Views: По просмотрам (сначала больше)
+    Top Day: Топ за 24 часа
+    Top Week: Топ за 7 дней
+    Top Month: Топ за 30 дней
+    Top All: Топ за всё время
+  Video Type:
+    Video Type: Тип видео
+    All: Все видео
+    Archive: Прошедшие трансляции
+    Highlight: Выделенные моменты
+    Upload: Видео
+  Anonymous: Аноним
+YouTube Account:
+  "{author} replied to {commentAuthor}": "{author} ответил(а) {commentAuthor}"
+  Like: Лайк
+  Dislike: Дизлайк
+  Rating Failed: "Не удалось поставить оценку на YouTube: {error}"
+  Vote Failed: "Не удалось проголосовать на YouTube: {error}"
+  Subscribe Failed: "Не удалось подписаться на YouTube: {error}"
+  Unsubscribe Failed: "Не удалось отписаться на YouTube: {error}"
+  Subscriptions Synced: "Подписки синхронизированы с YouTube: добавлено {added}, удалено {removed}"
+  Playlist Update Failed: "Не удалось обновить {playlistName} на YouTube: {error}"
+  Add a comment: Оставить комментарий
+  Add a reply: Добавить ответ
+  Mention Suggestions: Подсказки по упоминаниям
+  Switch Channel: Переключить канал
+  Comment: Комментировать
+  Reply: Ответить
+  Comment Posted: Комментарий отправлен
+  Reply Posted: Ответ отправлен
+  "{author} replied to your comment": "{author} ответил на ваш комментарий"
+  "{author} hearted your comment": "{author} отметил ваш комментарий сердечком"
+  Your comment got {count} likes: Ваш комментарий получил {count} отметку «Нравится» | Ваш комментарий получил {count} отметок «Нравится»
+  Comment Failed: "Не удалось опубликовать комментарий: {error}"
+  Delete Comment: Удалить комментарий
+  Delete Comment Confirmation: Удалить ваш комментарий с YouTube?
+  Comment Deleted: Комментарий удалён
+  Delete Comment Failed: "Не удалось удалить комментарий: {error}"
+  Edit Comment: Редактировать комментарий
+  Save: Сохранить
+  Comment Edited: Комментарий отредактирован
+  Edit Comment Failed: "Не удалось отредактировать комментарий: {error}"
+  Recommendations: Рекомендации YouTube
+  Recommendations Failed: Не удалось загрузить ваши рекомендации YouTube.
+Emote Picker:
+  Emotes: Эмодзи
+  Search Emotes: Поиск эмодзи
+  No Emotes Found: Эмодзи не найдены
+  Subscriber Emote: "{name}, для подписчиков уровня {tier}"
+  Follower Emote: "{name}, для фолловеров"
+  Search Results: Результаты поиска
+  Frequently Used: Часто используемые
+Twitch Account:
+  Send a Message: Отправить сообщение от имени {name}
+  Send: Отправить
+  Message Unconfirmed: Twitch не подтвердил ваше сообщение, поэтому оно могло не быть отправлено.
+  Follow Failed: "Не удалось подписаться на {name} на Twitch: {error}"
+  Unfollow Failed: "Не удалось отписаться от {name} на Twitch: {error}"
+  Follows Synced: "Отслеживаемые каналы синхронизированы с Twitch: добавлено {added}, удалено {removed}"
+  Channel Points: Баллы канала
+  Points Balance: "{name}: {points}"
+  Highlight My Message: Выделить сообщение
+  Send a Message in Sub-Only Mode: Отправить сообщение в режиме только для сабов
+  Unlock a Random Sub Emote: Разблокировать случайный эмодзи саба
+  Choose an Emote to Unlock: Выберите эмодзи для разблокировки
+  Modify a Single Emote: Изменить отдельный эмодзи
+  Emote Modifiers:
+    Black and White: Чёрно-белый
+    Horizontal Flip: Отражение по горизонтали
+    Sunglasses: Солнцезащитные очки
+    Squished: Сплющенный
+    Thinking: Задумчивость
+  Reward Paused: Приостановлено
+  Reward Sold Out: Распродано для этого стрима
+  Reward Cooldown: На перезарядке
+  Reward Subscribers Only: Только для сабов
+  Reward No Emotes: У вас есть все эмодзи
+  Reward Loading: Загрузка...
+  Reward Emotes Failed: Не удалось загрузить ваши эмодзи
+  Reward Message: Ваше сообщение
+  Redeem for: Получить за {points}
+  No Rewards: В этом канале сейчас нет наград за баллы канала.
+  Rewards Failed: "Не удалось загрузить награды: {error}"
+  Not Enough Points: Недостаточно баллов для этой награды.
+  Reward Changed: Канал изменил эту награду. Проверьте её и попробуйте снова.
+  Redeem Failed: "Не удалось получить награду: {error}"
+  Reward Redeemed: Получено {reward}
+  Emote Unlocked: Разблокирован эмодзи {emote}
+Twitch Chat:
+  Reply To: Ответить {name}
+  Translate Your Messages: Переводите ваши сообщения
+  Stop Translating Your Messages: Перестаньте переводить ваши сообщения
+  Translate Into: Перевести на
+  Sends As: "Отправлять от имени:"
+  Translation Preview Hint: Ваши сообщения отправляются на этом языке.
+  Translation Preview Hint YouTube: Отправить переводит ваше сообщение с помощью YouTube и показывает его здесь. Нажмите «Отправить» ещё раз, чтобы отправить его.
+  Translation Failed: "Ваше сообщение не отправлено, так как его не удалось перевести: {error}"
+  Edit Translation: Редактировать перевод
+  Edited Translation Hint: Ваш отредактированный перевод отправлен без изменений.
+  Replying To: Ответ пользователю {name}
+  Cancel Reply: Отменить ответ
+  Show Thread: Показать ветку
+  Thread: Ветка
+  Thread Start Missing: Эта ветка началась до того, как вы открыли чат.
+  Mention Suggestions: Подсказки упоминаний
+  Followers Only: Чат только для фолловеров
+  Followers Only For: "Чат только для фолловеров, минимальный срок подписки: {duration}"
+  Subscribers Only: Чат только для сабов
+  Verified Accounts Only: Только подтверждённые аккаунты
+  Emote Only: Чат только с эмодзи
+  Unique Messages: Только уникальные сообщения
+  Slow Mode: "Медленный режим: {duration} между сообщениями"
+  Shared Chat: Общий чат
+  Sent In: Отправлено в чат {name}
+  Message Deleted: Сообщение удалено модератором
+  Chat Cleared: Модератор очистил чат.
+  Chat Notices:
+    Followers Only: "Этот чат только для фолловеров. Подпишитесь на {channel}, чтобы писать сообщения. "
+    Followers Only Followed: Чтобы писать в этом чате, вы должны быть подписаны на {channel} не менее {duration}.
+    Subscribers Only: Этот чат только для сабов. Подпишитесь на {channel}, чтобы написать сообщение.
+    Emote Only: Этот чат работает в режиме только эмодзи, поэтому ваши сообщения могут содержать только эмодзи.
+    Slow Mode: Этот чат работает в медленном режиме. Вы сможете отправить следующее сообщение через {duration}.
+    Unique Only: В этом чате разрешены только уникальные сообщения, а ваше сообщение уже было отправлено ранее.
+    Duplicate: Ваше сообщение не отправлено, так как оно совпадает с сообщением, которое вы отправили менее 30 секунд назад.
+    Rate Limited: Ваше сообщение не отправлено, так как вы отправляете сообщения слишком быстро.
+    Timed Out: Вы получили тайм-аут ещё на {duration}.
+    Banned: Вы заблокированы в чате {channel}.
+    Channel Suspended: Этот канал не существует или был приостановлен.
+    Verified Email: Для этого чата требуется подтверждённый адрес электронной почты. Вы можете подтвердить свой адрес в настройках безопасности Twitch.
+    Verified Phone: Для этого чата требуется подтверждённый номер телефона. Вы можете подтвердить свой номер в настройках безопасности Twitch.
+    Held: Модераторы проверяют ваше сообщение, поэтому оно пока не отправлено.
+    Rejected: Ваше сообщение не отправлено из-за настроек модерации канала.
+    Not In Good Standing: Ваше сообщение не отправлено, так как ваш аккаунт не в хорошем статусе в этом канале.
+    No Permission: У вас нет разрешения на это действие.
+    Bad Characters: Ваше сообщение не отправлено, так как оно содержит символы, которые Twitch не может обработать.
+    Unknown Command: Twitch не распознаёт эту команду.
+  Notices:
+    Subscribed: "{name} оформил(а) подписку уровня {tier}."
+    Subscribed With Prime: "{name} подписался(ась) с Prime."
+    Subscription Months: Подписан(а) уже {count} мес.
+    Gifted Subscription: "{name} подарил(а) подписку уровня {tier} пользователю {recipient}."
+    Gifting Subscriptions: "{name} дарит сообществу {count} подп. уровня {tier}. | {name} дарит сообществу {count} подп. уровня {tier}."
+    Raid: "{name} делает рейд с {count} зрит. | {name} делает рейд с {count} зрит."
+    New Chatter: "{name} здесь впервые. Поздоровайтесь!"
+    Watch Streak: "{name} посмотрел(а) {count} стрим. подряд. | {name} посмотрел(а) {count} стрим. подряд."
+    Bits Badge: "{name} получил(а) новый значок за {count} Bits!"
+    Announcement: Объявление
+    Anonymous Gifter: Анонимный зритель
+    Timed Out: "{name} получил(а) тайм-аут на {duration}."
+    Banned: "{name} был(а) забанен(а)."
+    Gift Upgrade: "{name} продолжает подарочную подписку, полученную от {gifter}."
+    Anonymous Gift Upgrade: "{name} продолжает подарочную подписку, полученную от анонимного зрителя."
+    Prime Upgrade: "{name} перешёл(а) с подписки Prime на подписку уровня {tier}."
+    Paying Forward: "{name} передаёт подарочную подписку сообществу."
+    Paying Forward To: "{name} передаёт подарочную подписку пользователю {recipient}."
+  First Message: Первое сообщение
+  Highlighted Message: Выделенное сообщение
+  Redeemed Reward: Активировал(а) награду {reward}
+  Redeemed A Reward: Активировал(а) награду
+  Account Created: Аккаунт создан {date}
+  Following Since: Подписаны с {date}
+  Subscribed Months: Вы подписаны на {count} мес. | Вы подписаны уже {count} мес.
+  Mention: Упомянуть
+  Open Channel: Открыть канал
+  Messages In This Chat: Сообщения в этом чате
+  No Messages In This Chat: "{name} не писал(а) в этом чате с тех пор, как вы его открыли."
+  Emote Suggestions: Подсказки эмодзи
+  Command Suggestions: Подсказки команд
+  Commands:
+    Me: Отправьте сообщение в цвете вашего имени
+    Color: "Измените цвет вашего имени, например: /color HotPink или /color #1E90FF"
+  Color Changed: Цвет вашего имени теперь {color}
+  Color Failed: "Не удалось изменить цвет вашего имени: {error}"
+  Characters Left: "{count} символа осталось | {count} символов осталось"
+Twitch Page:
+  Twitch: Twitch
+  Search: Поиск на Twitch
+  Search Placeholder: Категории и каналы
+  Following: Подписки
+  Offline: Не в сети
+  No Followed Channels: Вы пока не подписаны ни на один канал Twitch.
+  No Followed Channels Live: Ни один из каналов, на которые вы подписаны, сейчас не транслирует прямой эфир.
+Text Translation:
+  Translating, please wait: Перевод выполняется, пожалуйста, подождите
+  Translation failed: Ошибка перевода
+  Downloading Language Model: Загрузка языковой модели для перевода с {source} на {target} ({size}) с {host}
+  Downloading Language Models: Загрузка языковых моделей перевода {language} ({size}) с {host}
+  Language Not Available On Device: Перевод на {language} на этом устройстве недоступен
+  Unknown Language: Язык этого текста неизвестен
+  Already In Language: Это сообщение уже на {language} языке
+  Confirm Download: Для перевода с {source} на {target} на этом устройстве нужны языковые модели ({size}) с сайта {host}
+  Confirm Engine Download: Для перевода на этом устройстве нужны движок перевода от Mozilla, который является программой, и языковые модели ({size}). Они загружаются напрямую с {host}, поэтому F-Droid и другие магазины приложений их не проверяют
+  Browser Not Allowed To Download: Mozilla разрешает загружать свои языковые модели только в Firefox и Safari. Откройте веб-приложение в одном из этих браузеров, чтобы переводить текст прямо на устройстве.
 Stats:
   Stats: Статистика
   Today: Сегодня
